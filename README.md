@@ -63,10 +63,6 @@ cd DECODE
 pip install -r requirements.txt
 ```
 
-All attention layers run on PyTorch's scaled-dot-product attention, as in the training and evaluation of the
-released adapters; FlashAttention is not needed. `DECODE_USE_FLASH_ATTN=1` switches to FlashAttention when it is
-installed (the outputs then differ slightly).
-
 ## Checkpoints
 
 Download Wan2.1-T2V-1.3B, the two base generators (each from its official release) and the DECODE adapters into
