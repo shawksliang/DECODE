@@ -51,7 +51,7 @@ inference.py        inference entry point
 
 - [x] Inference code
 - [x] [DECODE adapters](https://huggingface.co/shawks19/DECODE) for Self Forcing and LongLive
-- [ ] Training code
+- [ ] Data processing and training code
 
 ## Installation
 
