@@ -18,9 +18,8 @@
 
 <p align="center">
   <a href="https://shawksliang.github.io/DECODE/">Project page</a> |
-  <a href="#installation">Installation</a> |
-  <a href="#checkpoints">Checkpoints</a> |
-  <a href="#inference">Inference</a> |
+  <a href="https://arxiv.org/abs/2612.18615">Paper</a> |
+  <a href="https://huggingface.co/shawks19/DECODE">Checkpoints</a> |
   <a href="#citation">Citation</a>
 </p>
 
