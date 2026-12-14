@@ -1,0 +1,10 @@
+DECODE
+Copyright 2026 The DECODE authors
+
+This repository includes code from OPSD-V (https://github.com/MeiGen-AI/OPSD-V, commit 0f4b9b6, Apache License 2.0),
+which builds on Self-Forcing, LongLive, Wan2.1 and FramePack. The files keep the copyright notices and license
+identifiers they came with. Modified for DECODE: inference.py, pipeline/__init__.py, utils/scheduler.py,
+utils/wan_wrapper.py, the files in configs/, requirements.txt and .gitignore. utils/attention.py is new.
+
+wan/modules/causal_model.py and wan/modules/causal_model_infinity.py are marked CC BY-NC-SA 4.0 by their authors
+(Self-Forcing); that license applies to them.
