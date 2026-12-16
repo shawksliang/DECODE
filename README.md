@@ -36,6 +36,36 @@ drift on both the data side and the training side.
 DECODE trains a LoRA on top of an existing generator and does not change its 4-step sampler. This repository
 covers two generators built on Wan2.1-T2V-1.3B: Self Forcing and LongLive.
 
+## Video comparisons
+
+The first minute (top) and the last minute (bottom) of 240 s videos. Click an image to play the video.
+
+<table>
+  <tr>
+    <th width="25%">LongLive</th>
+    <th width="25%">+ OPSD-V</th>
+    <th width="25%">+ Clean Forcing<sup>†</sup></th>
+    <th width="25%">+ DECODE (ours)</th>
+  </tr>
+  <tr>
+    <td colspan="4"><a href="https://shawksliang.github.io/DECODE/static/video/coffee-first-last-minute.mp4"><img src="assets/coffee-first-last-minute.jpg" alt="First and last minute on LongLive"></a></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th width="25%">Self Forcing</th>
+    <th width="25%">+ OPSD-V</th>
+    <th width="25%">+ Clean Forcing<sup>†</sup></th>
+    <th width="25%">+ DECODE (ours)</th>
+  </tr>
+  <tr>
+    <td colspan="4"><a href="https://shawksliang.github.io/DECODE/static/video/rabbit-first-last-minute.mp4"><img src="assets/rabbit-first-last-minute.jpg" alt="First and last minute on Self Forcing"></a></td>
+  </tr>
+</table>
+
+<sup>†</sup> The 4-step versions, released for Self Forcing and re-trained on LongLive following its paper.
+
 ## Repository layout
 
 ```text
