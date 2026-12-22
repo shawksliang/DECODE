@@ -30,6 +30,8 @@
 - **Drift has a tendency of its own that Gaussian noise and hand-crafted perturbations cannot imitate**: training
   needs to bring in the model's inherent drift.
 
+## Overview
+
 DECODE is a self-distillation framework for post-training few-step autoregressive (AR) video generators against
 drift. On-policy self-distillation (OPSD) lets a copy of the model with a clean history supervise the student
 that reads its own drifted history. On video, the drift co-occurs with natural content change, and regressing
