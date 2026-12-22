@@ -23,6 +23,13 @@
   <a href="#citation">Citation</a>
 </p>
 
+> **TL;DR**
+>
+> - A world model that keeps evolving must **tell errors from freedom**: drift comes entangled with the unpredictable
+>   content of natural motion.
+> - Drift has a tendency of its own that Gaussian noise and hand-crafted perturbations cannot imitate: training
+>   needs to bring in **the model's inherent drift**.
+
 DECODE is a self-distillation framework for post-training few-step autoregressive (AR) video generators against
 drift. On-policy self-distillation (OPSD) lets a copy of the model with a clean history supervise the student
 that reads its own drifted history. On video, the drift co-occurs with natural content change, and regressing
